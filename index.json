@@ -5,10 +5,10 @@
     },
     "SettingsInfo" : {
         "version" : "请更新",
-        "title" : "",
-        "info"  : "",
+        "title" : "缓更通知",
+        "info"  : "停更至12-21，敬请谅解",
         "celebration" : false,
-        "show" : false
+        "show" : true
     },
     "semesterId" : "354",
     "TimeStamp" : "",
