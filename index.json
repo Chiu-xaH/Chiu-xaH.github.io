@@ -6,9 +6,9 @@
     "SettingsInfo" : {
         "version" : "请更新",
         "title" : "缓更通知",
-        "info"  : "停更至12-21，敬请谅解",
+        "info"  : "停更至12-18，敬请谅解",
         "celebration" : false,
-        "show" : true
+        "show" : false
     },
     "semesterId" : "354",
     "TimeStamp" : "",
